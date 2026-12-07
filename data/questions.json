@@ -1,0 +1,1055 @@
+[
+  {
+    "id": 1,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant l'Anatomie et Cytologie Pathologiques (ACP), laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elle étudie uniquement les maladies infectieuses."
+      },
+      {
+        "key": "B",
+        "text": "Elle étudie les altérations morphologiques des cellules et des tissus."
+      },
+      {
+        "key": "C",
+        "text": "Elle permet uniquement de réaliser des prises de sang."
+      },
+      {
+        "key": "D",
+        "text": "Elle remplace l'imagerie médicale."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Elle étudie les altérations morphologiques des cellules et des tissus."
+  },
+  {
+    "id": 2,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes, quelle tumeur maligne se développe à partir des mélanocytes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Naevus naevo-cellulaire"
+      },
+      {
+        "key": "B",
+        "text": "Chondrosarcome"
+      },
+      {
+        "key": "C",
+        "text": "Mélanome"
+      },
+      {
+        "key": "D",
+        "text": "Papillome"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Mélanome"
+  },
+  {
+    "id": 3,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes, quelle tumeur maligne est issue d'un épithélium glandulaire ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fibrosarcome"
+      },
+      {
+        "key": "B",
+        "text": "Adénocarcinome"
+      },
+      {
+        "key": "C",
+        "text": "Liposarcome"
+      },
+      {
+        "key": "D",
+        "text": "Mélanome"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Adénocarcinome"
+  },
+  {
+    "id": 4,
+    "type": "QCS",
+    "text": "Les cancers n’ont pas la même fréquence selon le sexe et la localisation de la tumeur. Indiquer la ou les réponses justes :",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le cancer le plus fréquent chez l’homme est le cancer du poumon"
+      },
+      {
+        "key": "B",
+        "text": "Le cancer le plus fréquent chez l’homme est le cancer colo-rectal"
+      },
+      {
+        "key": "C",
+        "text": "Le cancer le plus fréquent chez la femme est le cancer du sein"
+      },
+      {
+        "key": "D",
+        "text": "Le cancer le plus fréquent chez la femme est le cancer du poumon"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Le cancer le plus fréquent chez la femme est le cancer du sein"
+  },
+  {
+    "id": 5,
+    "type": "QCS",
+    "text": "La prévalence correspond à :",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le nombre de nouveaux cas sur une année"
+      },
+      {
+        "key": "B",
+        "text": "Le nombre total de personnes atteintes d'une maladie à un moment donné"
+      },
+      {
+        "key": "C",
+        "text": "Le nombre de décès liés à une maladie"
+      },
+      {
+        "key": "D",
+        "text": "La probabilité de guérison"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Le nombre total de personnes atteintes d'une maladie à un moment donné"
+  },
+  {
+    "id": 6,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant l'Anatomie et Cytologie Pathologiques (ACP), laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elle étudie uniquement les maladies infectieuses."
+      },
+      {
+        "key": "B",
+        "text": "Elle étudie les altérations morphologiques des cellules et des tissus."
+      },
+      {
+        "key": "C",
+        "text": "Elle permet uniquement de réaliser des prises de sang."
+      },
+      {
+        "key": "D",
+        "text": "Elle remplace l'imagerie médicale."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Elle étudie les altérations morphologiques des cellules et des tissus."
+  },
+  {
+    "id": 7,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes, quelle tumeur maligne se développe à partir des mélanocytes ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Naevus naevo-cellulaire"
+      },
+      {
+        "key": "B",
+        "text": "Chondrosarcome"
+      },
+      {
+        "key": "C",
+        "text": "Mélanome"
+      },
+      {
+        "key": "D",
+        "text": "Papillome"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : C. Mélanome"
+  },
+  {
+    "id": 8,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes, quelle tumeur maligne est issue d'un épithélium glandulaire ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fibrosarcome"
+      },
+      {
+        "key": "B",
+        "text": "Adénocarcinome"
+      },
+      {
+        "key": "C",
+        "text": "Liposarcome"
+      },
+      {
+        "key": "D",
+        "text": "Mélanome"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Adénocarcinome"
+  },
+  {
+    "id": 9,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes, laquelle est vraie ? Avant de faire une chimiothérapie chez une patiente de 65 ans qui présente un cancer du sein gauche localisé, récepteurs hormonaux positifs, Her2 négatif, Ki 67 à 15 %, grade 2 ; l'IDE qui l’accueille et vérifie son dossier avant la chimiothérapie doit obligatoirement s’assurer de :",
+    "options": [
+      {
+        "key": "A",
+        "text": "Que la patiente a une chambre implantable ou un cathéter veineux à insertion centrale avec un reflux présent."
+      },
+      {
+        "key": "B",
+        "text": "Que la patiente a une date de RDV avec son oncologue"
+      },
+      {
+        "key": "C",
+        "text": "Que la patiente a une consultation d'anesthésie"
+      },
+      {
+        "key": "D",
+        "text": "Que la patiente est à jeun"
+      },
+      {
+        "key": "E",
+        "text": "Que la patiente est en possession de ses ordonnances de support"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Que la patiente a une chambre implantable ou un cathéter veineux à insertion centrale avec un reflux présent."
+  },
+  {
+    "id": 10,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant la leucémie lymphoïde chronique, laquelle est fausse ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il s’agit d’un syndrome lymphoprolifératif constitué de lymphocytes immatures."
+      },
+      {
+        "key": "B",
+        "text": "Elle ne se transforme jamais en leucémie aiguë."
+      },
+      {
+        "key": "C",
+        "text": "Elle peut être à l’origine d’une anémie."
+      },
+      {
+        "key": "D",
+        "text": "Elle peut être à l’origine d’une thrombopénie."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Elle ne se transforme jamais en leucémie aiguë."
+  },
+  {
+    "id": 11,
+    "type": "QCS",
+    "text": "Concernant les examens utilisés pour diagnostiquer une leucémie lymphoïde chronique (LLC), quelle méthode est habituellement retenue pour confirmer le diagnostic ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L’étude de la moelle osseuse par myélogramme."
+      },
+      {
+        "key": "B",
+        "text": "L’analyse des marqueurs des lymphocytes circulants par immunophénotypage sanguin."
+      },
+      {
+        "key": "C",
+        "text": "Le prélèvement et l’analyse d’un ganglion lymphatique."
+      },
+      {
+        "key": "D",
+        "text": "La réalisation d’une biopsie ostéomédullaire."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. L’analyse des marqueurs des lymphocytes circulants par immunophénotypage sanguin."
+  },
+  {
+    "id": 12,
+    "type": "QCS",
+    "text": "Parmi les signes cliniques suivants, lequel peut conduire à la découverte d’une leucémie myéloïde chronique (LMC) ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une adénopathie cervicale isolée."
+      },
+      {
+        "key": "B",
+        "text": "Une splénomégalie."
+      },
+      {
+        "key": "C",
+        "text": "Une éruption cutanée diffuse."
+      },
+      {
+        "key": "D",
+        "text": "Une douleur thoracique."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Une splénomégalie."
+  },
+  {
+    "id": 13,
+    "type": "QCS",
+    "text": "Concernant l'aplasie fébrile, laquelle des propositions suivantes est correcte ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'antibiothérapie peut être débutée après réception des résultats des prélèvements microbiologiques."
+      },
+      {
+        "key": "B",
+        "text": "L'aplasie fébrile est une urgence médicale en raison du risque de choc septique."
+      },
+      {
+        "key": "C",
+        "text": "L'isolement protecteur est contre-indiqué."
+      },
+      {
+        "key": "D",
+        "text": "La surveillance des constantes n'est pas nécessaire."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. L'aplasie fébrile est une urgence médicale en raison du risque de choc septique."
+  },
+  {
+    "id": 14,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant la leucémie myéloïde aiguë (LAM), laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La LAM est plus fréquente chez l'enfant que chez l'adulte."
+      },
+      {
+        "key": "B",
+        "text": "La LAM représente environ 80 % des leucémies aiguës chez l'adulte."
+      },
+      {
+        "key": "C",
+        "text": "La LAM est une maladie fréquente touchant plus de 100 cas pour 100 000 habitants par an."
+      },
+      {
+        "key": "D",
+        "text": "La cause des LAM de novo est toujours connue."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. La LAM représente environ 80 % des leucémies aiguës chez l'adulte."
+  },
+  {
+    "id": 15,
+    "type": "QCS",
+    "text": "Parmi les signes cliniques suivants, lequel est fréquemment observé lors d'une leucémie myéloïde aiguë (LAM) ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Purpura cutanéo-muqueux et hématomes."
+      },
+      {
+        "key": "B",
+        "text": "Hypertension artérielle sévère isolée."
+      },
+      {
+        "key": "C",
+        "text": "Prurit chronique sans autre symptôme."
+      },
+      {
+        "key": "D",
+        "text": "Bradycardie sans fièvre."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Purpura cutanéo-muqueux et hématomes."
+  },
+  {
+    "id": 16,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant le diagnostic de la leucémie myéloïde aiguë (LAM), laquelle est juste ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le diagnostic est confirmé par la présence d'une splénomégalie."
+      },
+      {
+        "key": "B",
+        "text": "Le diagnostic est confirmé par un myélogramme montrant plus de 20 % de myéloblastes."
+      },
+      {
+        "key": "C",
+        "text": "Le diagnostic est confirmé par une thrombopénie isolée."
+      },
+      {
+        "key": "D",
+        "text": "Le diagnostic est confirmé par une hyperleucocytose."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Le diagnostic est confirmé par un myélogramme montrant plus de 20 % de myéloblastes."
+  },
+  {
+    "id": 17,
+    "type": "QCS",
+    "text": "Parmi les propositions suivantes concernant les traitements du cancer du sein, laquelle est vraie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un cancer triple négatif est traité par hormonothérapie seule."
+      },
+      {
+        "key": "B",
+        "text": "Le trastuzumab est un traitement ciblant HER2."
+      },
+      {
+        "key": "C",
+        "text": "Le ganglion sentinelle est réalisé uniquement en cas de métastases."
+      },
+      {
+        "key": "D",
+        "text": "Le létrozole est un médicament de chimiothérapie."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : B. Le trastuzumab est un traitement ciblant HER2."
+  },
+  {
+    "id": 21,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant le dépistage du cancer, lesquelles sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le dépistage recherche une maladie chez une personne sans symptôme."
+      },
+      {
+        "key": "B",
+        "text": "Le frottis cervico-utérin est un examen de dépistage."
+      },
+      {
+        "key": "C",
+        "text": "Le dépistage est réalisé uniquement chez les patients présentant des symptômes."
+      },
+      {
+        "key": "D",
+        "text": "La cytologie par brossage est un examen peu invasif."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Le dépistage recherche une maladie chez une personne sans symptôme. / B. Le frottis cervico-utérin est un examen de dépistage. / D. La cytologie par brossage est un examen peu invasif."
+  },
+  {
+    "id": 22,
+    "type": "QCM",
+    "text": "Parmi les examens suivants, lesquels peuvent être utilisés en ACP ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La macroscopie"
+      },
+      {
+        "key": "B",
+        "text": "La microscopie"
+      },
+      {
+        "key": "C",
+        "text": "L'immunohistochimie"
+      },
+      {
+        "key": "D",
+        "text": "L'électrocardiogramme"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. La macroscopie / B. La microscopie / C. L'immunohistochimie"
+  },
+  {
+    "id": 23,
+    "type": "QCM",
+    "text": "Concernant la RCP en cancérologie, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elle réunit différents professionnels de santé."
+      },
+      {
+        "key": "B",
+        "text": "Elle permet de discuter de la prise en charge du patient."
+      },
+      {
+        "key": "C",
+        "text": "Elle remplace l'analyse anatomopathologique."
+      },
+      {
+        "key": "D",
+        "text": "Elle peut conduire à une décision de chirurgie."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Elle réunit différents professionnels de santé. / B. Elle permet de discuter de la prise en charge du patient. / D. Elle peut conduire à une décision de chirurgie."
+  },
+  {
+    "id": 24,
+    "type": "QCM",
+    "text": "Concernant le diagnostic d'un cancer, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La preuve anatomopathologique est indispensable."
+      },
+      {
+        "key": "B",
+        "text": "Une biopsie correspond à un prélèvement de tissu chez le patient."
+      },
+      {
+        "key": "C",
+        "text": "Plus de 95 % des cancers sont classés selon des critères ACP."
+      },
+      {
+        "key": "D",
+        "text": "Une prise de sang suffit toujours pour confirmer un cancer."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. La preuve anatomopathologique est indispensable. / B. Une biopsie correspond à un prélèvement de tissu chez le patient. / C. Plus de 95 % des cancers sont classés selon des critères ACP."
+  },
+  {
+    "id": 25,
+    "type": "QCM",
+    "text": "Concernant le rôle de l'ACP dans le choix du traitement, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'ACP permet de déterminer le type précis du cancer."
+      },
+      {
+        "key": "B",
+        "text": "L'ACP participe à la classification TNM."
+      },
+      {
+        "key": "C",
+        "text": "L'examen extemporané est réalisé pendant une intervention chirurgicale."
+      },
+      {
+        "key": "D",
+        "text": "L'ACP n'a aucun rôle dans le choix des traitements."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. L'ACP permet de déterminer le type précis du cancer. / B. L'ACP participe à la classification TNM. / C. L'examen extemporané est réalisé pendant une intervention chirurgicale."
+  },
+  {
+    "id": 26,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant les états précancéreux, lesquelles sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ils augmentent le risque de développer un cancer."
+      },
+      {
+        "key": "B",
+        "text": "Ce sont toujours des cancers déjà constitués."
+      },
+      {
+        "key": "C",
+        "text": "Une inflammation chronique peut être un état précancéreux."
+      },
+      {
+        "key": "D",
+        "text": "Certaines infections virales peuvent favoriser l'apparition d'un cancer."
+      }
+    ],
+    "correct": [
+      "A",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Ils augmentent le risque de développer un cancer. / C. Une inflammation chronique peut être un état précancéreux. / D. Certaines infections virales peuvent favoriser l'apparition d'un cancer."
+  },
+  {
+    "id": 27,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes, lesquelles correspondent à des situations précancéreuses ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rectocolite hémorragique (RCH)"
+      },
+      {
+        "key": "B",
+        "text": "Infection à HPV"
+      },
+      {
+        "key": "C",
+        "text": "Dysplasie du col de l'utérus"
+      },
+      {
+        "key": "D",
+        "text": "Fracture du fémur"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Rectocolite hémorragique (RCH) / B. Infection à HPV / C. Dysplasie du col de l'utérus"
+  },
+  {
+    "id": 28,
+    "type": "QCM",
+    "text": "Concernant l'Institut National du Cancer (INCa), quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "C'est une agence d'expertise sanitaire et scientifique en cancérologie"
+      },
+      {
+        "key": "B",
+        "text": "Il coordonne les actions de lutte contre le cancer"
+      },
+      {
+        "key": "C",
+        "text": "Il a été créé en 2004"
+      },
+      {
+        "key": "D",
+        "text": "Il dépend uniquement du ministère de la Santé"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. C'est une agence d'expertise sanitaire et scientifique en cancérologie / B. Il coordonne les actions de lutte contre le cancer / C. Il a été créé en 2004"
+  },
+  {
+    "id": 29,
+    "type": "QCM",
+    "text": "Concernant l'incidence, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elle correspond au nombre de nouveaux cas d'une maladie sur une période donnée"
+      },
+      {
+        "key": "B",
+        "text": "Elle est généralement calculée sur une année"
+      },
+      {
+        "key": "C",
+        "text": "Elle s'exprime souvent pour 100 000 habitants"
+      },
+      {
+        "key": "D",
+        "text": "Elle correspond au nombre total de personnes vivant avec la maladie"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Elle correspond au nombre de nouveaux cas d'une maladie sur une période donnée / B. Elle est généralement calculée sur une année / C. Elle s'exprime souvent pour 100 000 habitants"
+  },
+  {
+    "id": 30,
+    "type": "QCM",
+    "text": "Concernant la survie des cancers, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La survie se mesure à partir du diagnostic."
+      },
+      {
+        "key": "B",
+        "text": "Le cancer du pancréas présente une très faible survie à 5 ans."
+      },
+      {
+        "key": "C",
+        "text": "Le cancer de la prostate possède un excellent pronostic à 5 ans."
+      },
+      {
+        "key": "D",
+        "text": "Tous les cancers ont une survie comparable."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. La survie se mesure à partir du diagnostic. / B. Le cancer du pancréas présente une très faible survie à 5 ans. / C. Le cancer de la prostate possède un excellent pronostic à 5 ans."
+  },
+  {
+    "id": 31,
+    "type": "QCM",
+    "text": "Quelles propositions sont correctes :",
+    "options": [
+      {
+        "key": "A",
+        "text": "La rate et les ganglions lymphatiques sont des organes lymphoïdes secondaires."
+      },
+      {
+        "key": "B",
+        "text": "Certains tissus lymphoïdes diffus sont associés aux organes et font partie des organes lymphoïdes secondaires."
+      },
+      {
+        "key": "C",
+        "text": "Au cours des lymphomes, les organes lymphoïdes secondaires sont souvent le lieu du processus tumoral."
+      },
+      {
+        "key": "D",
+        "text": "Les leucémies aigues ne donnent jamais d’adénopathies."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. La rate et les ganglions lymphatiques sont des organes lymphoïdes secondaires. / B. Certains tissus lymphoïdes diffus sont associés aux organes et font partie des organes lymphoïdes secondaires. / C. Au cours des lymphomes, les organes lymphoïdes secondaires sont souvent le lieu du processus tumoral."
+  },
+  {
+    "id": 32,
+    "type": "QCM",
+    "text": "Quelles propositions sont correctes sur les masses médiastinales :",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les lymphomes sont parfois responsables de masses médiastinales."
+      },
+      {
+        "key": "B",
+        "text": "Les masses médiastinales peuvent comprimer le cœur et les gros vaisseaux."
+      },
+      {
+        "key": "C",
+        "text": "Un patient avec une masse médiastinale doit être allongé en décubitus dorsal en attente du médecin."
+      },
+      {
+        "key": "D",
+        "text": "Les masses médiastinales sont souvent responsables d’un syndrome cave inferieur."
+      }
+    ],
+    "correct": [
+      "A",
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Les lymphomes sont parfois responsables de masses médiastinales. / B. Les masses médiastinales peuvent comprimer le cœur et les gros vaisseaux."
+  },
+  {
+    "id": 33,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes, lesquelles sont des organes lymphoïdes primaires ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Moelle osseuse"
+      },
+      {
+        "key": "B",
+        "text": "Thymus"
+      },
+      {
+        "key": "C",
+        "text": "Rate"
+      },
+      {
+        "key": "D",
+        "text": "Ganglions lymphatiques"
+      },
+      {
+        "key": "E",
+        "text": "Amygdales"
+      }
+    ],
+    "correct": [
+      "A",
+      "B"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Moelle osseuse / B. Thymus"
+  },
+  {
+    "id": 34,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes, lesquelles sont des signes pouvant être observés lors d'une splénomégalie ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Douleurs abdominales"
+      },
+      {
+        "key": "B",
+        "text": "Satiété précoce"
+      },
+      {
+        "key": "C",
+        "text": "Asymptomatique"
+      },
+      {
+        "key": "D",
+        "text": "Hématurie"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Douleurs abdominales / B. Satiété précoce / C. Asymptomatique"
+  },
+  {
+    "id": 35,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes concernant le dépistage du cancer, lesquelles sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le dépistage recherche une maladie chez une personne sans symptôme."
+      },
+      {
+        "key": "B",
+        "text": "Le frottis cervico-utérin est un examen de dépistage."
+      },
+      {
+        "key": "C",
+        "text": "Le dépistage est réalisé uniquement chez les patients présentant des symptômes."
+      },
+      {
+        "key": "D",
+        "text": "La cytologie par brossage est un examen peu invasif."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Le dépistage recherche une maladie chez une personne sans symptôme. / B. Le frottis cervico-utérin est un examen de dépistage. / D. La cytologie par brossage est un examen peu invasif."
+  },
+  {
+    "id": 36,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes, lesquelles sont vraies :",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les leucémies aiguës constituent des urgences thérapeutiques"
+      },
+      {
+        "key": "B",
+        "text": "Les leucémies aiguës sont des maladies fréquentes"
+      },
+      {
+        "key": "C",
+        "text": "Les leucémies aiguës sont des malades de bon pronostic"
+      },
+      {
+        "key": "D",
+        "text": "Les leucémies aiguës sont prises en charge uniquement dans des services spécialisés"
+      }
+    ],
+    "correct": [
+      "A",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Les leucémies aiguës constituent des urgences thérapeutiques / D. Les leucémies aiguës sont prises en charge uniquement dans des services spécialisés"
+  },
+  {
+    "id": 37,
+    "type": "QCM",
+    "text": "Concernant le rôle de l'ACP dans le choix du traitement, quelles propositions sont vraies ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'ACP permet de déterminer le type précis du cancer."
+      },
+      {
+        "key": "B",
+        "text": "L'ACP participe à la classification TNM."
+      },
+      {
+        "key": "C",
+        "text": "L'examen extemporané est réalisé pendant une intervention chirurgicale."
+      },
+      {
+        "key": "D",
+        "text": "L'ACP n'a aucun rôle dans le choix des traitements."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. L'ACP permet de déterminer le type précis du cancer. / B. L'ACP participe à la classification TNM. / C. L'examen extemporané est réalisé pendant une intervention chirurgicale."
+  },
+  {
+    "id": 38,
+    "type": "QCM",
+    "text": "Parmi les facteurs de risque du cancer du sein, lesquels sont reconnus ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les antécédents personnels de cancer du sein ou de l'ovaire."
+      },
+      {
+        "key": "B",
+        "text": "Les antécédents familiaux de cancer du sein ou de l'ovaire."
+      },
+      {
+        "key": "C",
+        "text": "Une mutation des gènes BRCA1 ou BRCA2."
+      },
+      {
+        "key": "D",
+        "text": "Une irradiation thoracique à forte dose dans les antécédents."
+      },
+      {
+        "key": "E",
+        "text": "La vaccination contre la grippe."
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Les antécédents personnels de cancer du sein ou de l'ovaire. / B. Les antécédents familiaux de cancer du sein ou de l'ovaire. / C. Une mutation des gènes BRCA1 ou BRCA2. / D. Une irradiation thoracique à forte dose dans les antécédents."
+  },
+  {
+    "id": 39,
+    "type": "QCM",
+    "text": "Parmi les propositions suivantes, lesquelles correspondent à des situations précancéreuses ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rectocolite hémorragique (RCH)"
+      },
+      {
+        "key": "B",
+        "text": "Infection à HPV"
+      },
+      {
+        "key": "C",
+        "text": "Dysplasie du col de l'utérus"
+      },
+      {
+        "key": "D",
+        "text": "Fracture du fémur"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. Rectocolite hémorragique (RCH) / B. Infection à HPV / C. Dysplasie du col de l'utérus"
+  },
+  {
+    "id": 40,
+    "type": "QCM",
+    "text": "En termes d'épidémiologie sur le cancer du sein, cochez les réponses vraie(s) ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "C 'est le premier cancer en termes d'incidence chez la femme"
+      },
+      {
+        "key": "B",
+        "text": "C'est le premier cancer en termes de mortalité chez la femme"
+      },
+      {
+        "key": "C",
+        "text": "La nulliparité, le surpoids et l'obésité, la contraception hormonale sont des facteurs de risque de développé le cancer du sein"
+      },
+      {
+        "key": "D",
+        "text": "l'âge moyen au diagnostic est de 35 ans"
+      },
+      {
+        "key": "E",
+        "text": "Il ne touche jamais les hommes"
+      }
+    ],
+    "correct": [
+      "A",
+      "B",
+      "C"
+    ],
+    "feedback": "Selon le corrigé fourni : A. C 'est le premier cancer en termes d'incidence chez la femme / B. C'est le premier cancer en termes de mortalité chez la femme / C. La nulliparité, le surpoids et l'obésité, la contraception hormonale sont des facteurs de risque de développé le cancer du sein"
+  }
+]

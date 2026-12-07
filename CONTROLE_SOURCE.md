@@ -1,0 +1,41 @@
+# Correspondance des réponses du document
+
+- Q1 (QCS) : B
+- Q2 (QCS) : C
+- Q3 (QCS) : B
+- Q4 (QCS) : C
+- Q5 (QCS) : B
+- Q6 (QCS) : B
+- Q7 (QCS) : C
+- Q8 (QCS) : B
+- Q9 (QCS) : A
+- Q10 (QCS) : B
+- Q11 (QCS) : B
+- Q12 (QCS) : B
+- Q13 (QCS) : B
+- Q14 (QCS) : B
+- Q15 (QCS) : A
+- Q16 (QCS) : B
+- Q17 (QCS) : B
+- Q21 (QCM) : A, B, D
+- Q22 (QCM) : A, B, C
+- Q23 (QCM) : A, B, D
+- Q24 (QCM) : A, B, C
+- Q25 (QCM) : A, B, C
+- Q26 (QCM) : A, C, D
+- Q27 (QCM) : A, B, C
+- Q28 (QCM) : A, B, C
+- Q29 (QCM) : A, B, C
+- Q30 (QCM) : A, B, C
+- Q31 (QCM) : A, B, C
+- Q32 (QCM) : A, B
+- Q33 (QCM) : A, B
+- Q34 (QCM) : A, B, C
+- Q35 (QCM) : A, B, D
+- Q36 (QCM) : A, D
+- Q37 (QCM) : A, B, C
+- Q38 (QCM) : A, B, C, D
+- Q39 (QCM) : A, B, C
+- Q40 (QCM) : A, B, C
+
+Numéros absents : 18, 19, 20.
